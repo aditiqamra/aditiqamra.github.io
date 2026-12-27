@@ -1,0 +1,869 @@
+{
+  "text": {
+    "firstName": "Aditi",
+    "lastName": "Qamra",
+    "degree": ", PhD",
+    "homeIntro": "I work at the intersection of cancer biology, biometrics and clinical development, using data to inform decisions about cancer treatments and diagnostics.",
+    "homeBio": "I’m a Senior Biostatistician at ArteraAI, working with clinical, product and machine learning teams to develop and validate AI-based cancer tests. Over six and a half years at Roche, I worked across early- and late-stage oncology development, from biomarker discovery and assay evaluation to dose selection, statistical trial design, go/no-go decisions and regulatory responses.",
+    "featuredHeading": "Selected work",
+    "writingHeading": "Writing",
+    "beyondHeading": "Beyond work",
+    "beyondBody": "I am a trained Indian classical singer and enjoy reading Japanese literature, among other things.",
+    "researchTitle": "My research",
+    "researchEyebrow": "ONCOLOGY",
+    "researchIntro": "During my PhD, I studied how gastric tumors might escape immune recognition. These days, I’m interested in what a tissue slide can tell us about a patient’s prognosis and how we can test whether a biomarker helps predict who benefits from treatment.",
+    "cvTitle": "Aditi Qamra",
+    "cvEyebrow": "CURRICULUM VITAE",
+    "cvIntro": "Oncology biometrics · Clinical development · AI diagnostics",
+    "cvLocation": "Greater Toronto Area, Canada",
+    "researchTheme1": "Computational cancer biology",
+    "researchThemeBody1": "Epigenomics, transcriptional regulation, multi-omics and mechanisms of tumor biology.",
+    "researchTheme2": "Translational & clinical science",
+    "researchThemeBody2": "Biomarker development, treatment selection, longitudinal outcomes and clinical evidence generation.",
+    "researchTheme3": "AI-enabled precision oncology",
+    "researchThemeBody3": "Learning from digital pathology, clinical validation, and the reliability of model-derived biomarkers.",
+    "cvYears": "10+ years",
+    "cvSummary": "Oncology biometrics and clinical development, spanning data acquisition and quality, statistical strategy, biomarker discovery, clinical validation and cross-functional project leadership.",
+    "cvExpertiseTitle": "Core expertise",
+    "footerText": "Curiosity, rigor & a little wonder.",
+    "expert0": "I work across the data lifecycle, from acquisition and cohort selection to data management, harmonization and quality assessment. My focus is making sure the data can answer the scientific and clinical questions we are asking.",
+    "expert1": "I help teams choose endpoints and plan analyses across Phase I–III trials. At ArteraAI, I work on clinical validation of AI-based cancer tests, including assessing performance across patient groups and whether predicted risks match observed outcomes.",
+    "expert2": "I bring clinical, statistical and technical teams together around scientific priorities. At Roche, I led analytical work across oncology programs, coordinated analysts and statistical programmers, and built an R community that grew to over 500 members. I also mentor scientists.",
+    "contactIntro": "If you’re working in oncology, biometrics, AI or biotech, or simply curious about something you’ve read here, I’d love to connect.",
+    "homeCommunity": "I lead the Toronto chapter of TechBio Transformers, bringing biotech founders, researchers, students and anyone who wants to talk science together through local meetups.",
+    "substackTitle": "A cellular video",
+    "substackDescription": "What if we could watch a cell and all its processes live? A thought experiment about live-cell imaging, new biological discoveries and the data we might need to build a virtual cell.",
+    "substackDate": "2 July 2025",
+    "expertiseHeading": "Areas of expertise"
+  },
+  "publications": [
+    {
+      "year": "2026",
+      "journal": "Nature Genetics",
+      "title": "Transposable elements shape stemness in normal and leukemic hematopoiesis",
+      "note": "Grillo, Nadorp, Qamra, et al.",
+      "tags": [
+        "biology"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42082719/",
+      "id": "pub-1",
+      "featureOrder": 2,
+      "summary": "From the regulatory genome to the cellular properties that sustain leukemia.",
+      "featureTitle": "Gene regulation in leukaemia stem cells",
+      "featureMeta": "NATURE GENETICS · 2026"
+    },
+    {
+      "year": "2025",
+      "journal": "Nature Communications",
+      "title": "Non-small cell lung cancer molecular subtypes and vulnerability to immunotherapy treatment combinations",
+      "note": "Lu, Hamidi, Socinski, et al. (including Aditi Qamra) · Published online December 2025",
+      "tags": [
+        "clinical",
+        "ai"
+      ],
+      "url": "https://www.nature.com/articles/s41467-025-66803-8",
+      "id": "pub-2",
+      "featureOrder": 0,
+      "summary": "",
+      "featureTitle": "",
+      "featureMeta": ""
+    },
+    {
+      "year": "2025",
+      "journal": "Nature Medicine",
+      "title": "Peri-operative atezolizumab in early-stage triple-negative breast cancer: final results and ctDNA analyses from the randomized phase 3 IMpassion031 trial",
+      "note": "Mittendorf, Assaf, Harbeck, et al. (including Aditi Qamra)",
+      "tags": [
+        "clinical"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40467898/",
+      "id": "pub-3",
+      "featureOrder": 3,
+      "summary": "Final clinical trial results and analysis of circulating tumor DNA in IMpassion031.",
+      "featureTitle": "Tracking tumour DNA in early breast cancer",
+      "featureMeta": "NATURE MEDICINE · 2025"
+    },
+    {
+      "year": "2023",
+      "journal": "Cancer Research · AACR oral presentation",
+      "title": "Digital pathology based prognostic & predictive biomarkers in metastatic non-small cell lung cancer",
+      "note": "Qamra, Srivastava, Fuentes, et al. · Conference abstract",
+      "tags": [
+        "clinical",
+        "ai"
+      ],
+      "url": "https://aacrjournals.org/cancerres/article/83/7_Supplement/5705/722854/Abstract-5705-Digital-pathology-based-prognostic",
+      "id": "pub-4",
+      "featureOrder": 4,
+      "summary": "",
+      "featureTitle": "Digital pathology biomarkers in metastatic lung cancer",
+      "featureMeta": "AACR · 2023 · FIRST-AUTHOR ORAL PRESENTATION"
+    },
+    {
+      "year": "2023",
+      "journal": "Cancer Discovery",
+      "title": "Transposable Elements Are Co-opted as Oncogenic Regulatory Elements by Lineage-Specific Transcription Factors in Prostate Cancer",
+      "note": "Grillo, Keshavarzian, Nand, et al. (including Aditi Qamra)",
+      "tags": [
+        "biology"
+      ],
+      "url": "https://aacrjournals.org/cancerdiscovery/article/13/11/2470/729834/Transposable-Elements-Are-Co-opted-as-Oncogenic",
+      "id": "prostate",
+      "featureOrder": 0,
+      "summary": "",
+      "featureTitle": "",
+      "featureMeta": ""
+    },
+    {
+      "year": "2017",
+      "journal": "Cancer Discovery",
+      "title": "Epigenomic Promoter Alterations Amplify Gene Isoform and Immunogenic Diversity in Gastric Adenocarcinoma",
+      "note": "Qamra, Xing, Padmanabhan, et al. · Joint first author",
+      "tags": [
+        "biology"
+      ],
+      "url": "https://doi.org/10.1158/2159-8290.CD-16-1022",
+      "id": "pub-5",
+      "featureOrder": 1,
+      "summary": "How changes in gene regulation contribute to the molecular and immunogenic diversity of gastric cancer.",
+      "featureTitle": "How gastric tumours may evade immune recognition",
+      "featureMeta": "CANCER DISCOVERY · 2017 · JOINT FIRST AUTHOR"
+    },
+    {
+      "year": "2016",
+      "journal": "Gastroenterology",
+      "title": "ADAR-Mediated RNA Editing Predicts Progression and Prognosis of Gastric Cancer",
+      "note": "Chan, Qamra, Tan, et al.",
+      "tags": [
+        "biology",
+        "clinical"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27373511/",
+      "id": "pub-6",
+      "featureOrder": 0,
+      "summary": "",
+      "featureTitle": "",
+      "featureMeta": ""
+    }
+  ],
+  "entries": [],
+  "books": [],
+  "roles": [
+    {
+      "id": "role-1",
+      "kind": "experience",
+      "dates": "Nov 2025 – Present",
+      "title": "Senior Biostatistician",
+      "organization": "ArteraAI",
+      "description": "I lead statistical strategy and evidence generation for AI-enabled oncology tests across prostate and bladder cancer. My work spans data acquisition, cohort curation, model development, analytical and clinical validation, endpoint selection, performance, calibration, subgroup analyses and bias assessment. I partner with clinical, product, AI/ML and regulatory teams and external institutions to inform product development and regulatory decisions."
+    },
+    {
+      "id": "techbio",
+      "kind": "experience",
+      "title": "Toronto Chapter Lead",
+      "organization": "TechBio Transformers",
+      "dates": "2025 – Present",
+      "description": "I lead the Toronto chapter, organizing meetups for biotech founders, researchers, students and anyone curious about the science. We’ve held two in the GTA so far, including one with a scientific talk. If you’d like to join us or share an idea, I’d love to hear from you."
+    },
+    {
+      "id": "role-2",
+      "kind": "experience",
+      "dates": "May 2022 – Nov 2025",
+      "title": "Senior Data Scientist (L4), Early Oncology Development",
+      "organization": "Genentech / Roche",
+      "description": "- Co-led the statistical strategy for a solid-tumor T-cell engager program, designing dose-escalation studies, informing dose selection and go/no-go decisions, and delivering regulatory analyses.\n- Led multi-omic analysis of digital pathology, gene expression and clinical data to understand drivers of response to immunotherapy in multiple solid tumors. Identified an H&E-based predictive biomarker supporting therapeutic hypotheses and patient selection strategies.\n- Presented scientific findings to internal review committees, securing funding to expand digital pathology data generation across additional cancer indications.\n- Led sample selection and multi-vendor ctDNA evaluation in late-phase HER2-positive breast cancer trials, establishing the prognostic value of post-surgical ctDNA.\n- Co-developed translational biomarker strategies and clinical analysis plans to characterize mechanisms of action in emerging therapeutic programs.\n- Led longitudinal real-world data analyses to inform patient selection and clinical trial planning."
+    },
+    {
+      "id": "role-3",
+      "kind": "experience",
+      "dates": "Aug 2020 – May 2022",
+      "title": "Senior Data Scientist (L3), Early Oncology Development",
+      "organization": "Genentech / Roche",
+      "description": "- Served as Data Science Project Lead for a bispecific therapeutic program in multiple myeloma, leading a team of six statistical programmers to deliver FDA information requests and regulatory submissions.\n- Led biomarker analyses investigating determinants of neoantigen immunogenicity, informing neoantigen selection strategies for personalized mRNA cancer vaccines.\n- Established fit-for-purpose analytical solutions, data visualization strategies and GxP-compliant quality control processes for clinical reporting.\n- Co-developed Roche's internal playbook for implementing prognostic models in clinical trials, supporting the adoption of statistical best practices across Pharma Development.\n- Mentored graduate-level researchers in machine learning and computational biomarker discovery."
+    },
+    {
+      "id": "role-4",
+      "kind": "experience",
+      "dates": "Apr 2019 – Aug 2020",
+      "title": "Data Scientist, Late Phase Oncology",
+      "organization": "Genentech / Roche",
+      "description": "- Initiated a digital pathology research pilot that helped establish a collaboration with PathAI.\n- Developed a gene expression classifier for molecular subtyping of ovarian cancer.\n- Founded an R programming community that grew to more than 500 members across Roche and Genentech, fostering knowledge sharing and technical capability development."
+    },
+    {
+      "id": "role-5",
+      "kind": "experience",
+      "dates": "Feb 2018 – Apr 2019",
+      "title": "Postdoctoral Fellow",
+      "organization": "Princess Margaret Cancer Centre",
+      "description": "Led a multidisciplinary study of gene regulation in leukemia stem cells. Combined bulk and single-cell data to identify a potential therapeutic target and secured CAD $100,000 in research funding."
+    },
+    {
+      "id": "role-6",
+      "kind": "experience",
+      "dates": "Aug 2013 – Dec 2017",
+      "title": "Graduate Research Fellow",
+      "organization": "Genome Institute of Singapore",
+      "description": "Studied how alternative promoters may help gastric tumors evade immune recognition. This work led to a joint first-author paper in Cancer Discovery and two patent applications."
+    },
+    {
+      "id": "role-7",
+      "kind": "education",
+      "dates": "2013 – 2017",
+      "title": "PhD, Computational Biology",
+      "organization": "National University of Singapore / Genome Institute of Singapore",
+      "description": "GIS Graduate Student Award for Best Doctoral Thesis (2017) and Singapore International Graduate Award (A*STAR)."
+    },
+    {
+      "id": "biodesign",
+      "kind": "education",
+      "title": "Biodesign Innovation Class",
+      "organization": "Singapore-Stanford Biodesign",
+      "dates": "2015",
+      "description": "Best Project Award for OncoGLO, a prototype for assessing surgical margins during breast cancer surgery."
+    },
+    {
+      "id": "role-8",
+      "kind": "education",
+      "dates": "2007 – 2011",
+      "title": "BE, Biotechnology",
+      "organization": "Delhi College of Engineering, University of Delhi",
+      "description": ""
+    }
+  ],
+  "likes": [],
+  "topics": [
+    {
+      "label": "Digital pathology",
+      "url": "#research"
+    },
+    {
+      "label": "Predictive biomarkers",
+      "url": "#research"
+    },
+    {
+      "label": "AI interpretability",
+      "url": "#research"
+    },
+    {
+      "label": "AI evaluation",
+      "url": "#research"
+    }
+  ],
+  "hero": {
+    "src": "/tissue.jpg",
+    "alt": "Pink and purple H&E-stained gastric adenocarcinoma micrograph",
+    "caption": "Gastric adenocarcinoma",
+    "credit": "H&E-stained micrograph (illustrative) · CoRus13 · CC BY-SA 4.0",
+    "originalCredit": true
+  },
+  "skills": [
+    "AI/ML clinical validation",
+    "Predictive & prognostic biomarkers",
+    "Trial design & evidence generation",
+    "Multi-omics and digital pathology",
+    "Cross-functional scientific leadership",
+    "R, Python, SQL, Git, HPC"
+  ],
+  "art": [
+    {
+      "id": "flower-80001",
+      "image": "/flower-80001.webp",
+      "title": "Framed golden flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80002",
+      "image": "/flower-80002.webp",
+      "title": "Burgundy leaves and stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80005",
+      "image": "/flower-80005.webp",
+      "title": "Three orange flowers in a frame",
+      "post": ""
+    },
+    {
+      "id": "flower-80006",
+      "image": "/flower-80006.webp",
+      "title": "Delicate lilac blossoms",
+      "post": ""
+    },
+    {
+      "id": "flower-80007",
+      "image": "/flower-80007.webp",
+      "title": "Golden stems on red",
+      "post": ""
+    },
+    {
+      "id": "flower-80009",
+      "image": "/flower-80009.webp",
+      "title": "Botanical candles on a lace mat",
+      "post": ""
+    },
+    {
+      "id": "flower-80011",
+      "image": "/flower-80011.webp",
+      "title": "Purple flowers on a pillar candle",
+      "post": ""
+    },
+    {
+      "id": "flower-80014",
+      "image": "/flower-80014.webp",
+      "title": "An assortment of botanical candles",
+      "post": ""
+    },
+    {
+      "id": "flower-80016",
+      "image": "/flower-80016.webp",
+      "title": "A row of botanical bookmarks",
+      "post": ""
+    },
+    {
+      "id": "flower-80017",
+      "image": "/flower-80017.webp",
+      "title": "Blue and purple flowers on a candle",
+      "post": ""
+    },
+    {
+      "id": "flower-80020",
+      "image": "/flower-80020.webp",
+      "title": "Butterfly and leaf tray",
+      "post": ""
+    },
+    {
+      "id": "flower-80021",
+      "image": "/flower-80021.webp",
+      "title": "Yellow and purple flowers in a frame",
+      "post": ""
+    },
+    {
+      "id": "flower-80023",
+      "image": "/flower-80023.webp",
+      "title": "Pink blossoms scattered on white",
+      "post": ""
+    },
+    {
+      "id": "flower-80024",
+      "image": "/flower-80024.webp",
+      "title": "A triptych of yellow flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80025",
+      "image": "/flower-80025.webp",
+      "title": "A bird among blue blossoms",
+      "post": ""
+    },
+    {
+      "id": "flower-80026",
+      "image": "/flower-80026.webp",
+      "title": "A butterfly made from leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80027",
+      "image": "/flower-80027.webp",
+      "title": "Blue blossoms in a pale wood frame",
+      "post": ""
+    },
+    {
+      "id": "flower-80030",
+      "image": "/flower-80030.webp",
+      "title": "A tiny garden of flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80031",
+      "image": "/flower-80031.webp",
+      "title": "Purple blossoms and green stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80032",
+      "image": "/flower-80032.webp",
+      "title": "Yellow daisies and slender leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80034",
+      "image": "/flower-80034.webp",
+      "title": "A pink and yellow flower",
+      "post": ""
+    },
+    {
+      "id": "flower-80035",
+      "image": "/flower-80035.webp",
+      "title": "Red flowers and rounded leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80037",
+      "image": "/flower-80037.webp",
+      "title": "Pink flower heads and grasses",
+      "post": ""
+    },
+    {
+      "id": "flower-80040",
+      "image": "/flower-80040.webp",
+      "title": "Yellow flowers on branching stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80041",
+      "image": "/flower-80041.webp",
+      "title": "A small bouquet with dark leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80042",
+      "image": "/flower-80042.webp",
+      "title": "Blue and golden branching blossoms",
+      "post": ""
+    },
+    {
+      "id": "flower-80043",
+      "image": "/flower-80043.webp",
+      "title": "Pansies and green leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80044",
+      "image": "/flower-80044.webp",
+      "title": "Purple flowers on branching stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80045",
+      "image": "/flower-80045.webp",
+      "title": "Red flowers beneath a golden sun",
+      "post": ""
+    },
+    {
+      "id": "flower-80046",
+      "image": "/flower-80046.webp",
+      "title": "Orange flowers and feathery foliage",
+      "post": ""
+    },
+    {
+      "id": "flower-80047",
+      "image": "/flower-80047.webp",
+      "title": "Pale pink flowers and dark leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80048",
+      "image": "/flower-80048.webp",
+      "title": "Bright blue blooms and serrated leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80049",
+      "image": "/flower-80049.webp",
+      "title": "Blue flowers in a tiny vase",
+      "post": ""
+    },
+    {
+      "id": "flower-80050",
+      "image": "/flower-80050.webp",
+      "title": "Framed yellow flower composition",
+      "post": ""
+    },
+    {
+      "id": "flower-80051",
+      "image": "/flower-80051.webp",
+      "title": "Framed autumnal flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80052",
+      "image": "/flower-80052.webp",
+      "title": "Little figures in flower-petal dresses",
+      "post": ""
+    },
+    {
+      "id": "flower-80053",
+      "image": "/flower-80053.webp",
+      "title": "Purple blossoms and ferns",
+      "post": ""
+    },
+    {
+      "id": "flower-80054",
+      "image": "/flower-80054.webp",
+      "title": "Blue petals on fine stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80055",
+      "image": "/flower-80055.webp",
+      "title": "A delicate spray of blue flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80060",
+      "image": "/flower-80060.webp",
+      "title": "Three floral candles",
+      "post": ""
+    },
+    {
+      "id": "flower-80061",
+      "image": "/flower-80061.webp",
+      "title": "Pressed leaves and flowers on yellow",
+      "post": ""
+    },
+    {
+      "id": "flower-80062",
+      "image": "/flower-80062.webp",
+      "title": "A row of miniature flower figures",
+      "post": ""
+    },
+    {
+      "id": "flower-80070",
+      "image": "/flower-80070.webp",
+      "title": "A slender botanical bookmark",
+      "post": ""
+    },
+    {
+      "id": "flower-80071",
+      "image": "/flower-80071.webp",
+      "title": "Pink petals on a bookmark",
+      "post": ""
+    },
+    {
+      "id": "flower-80072",
+      "image": "/flower-80072.webp",
+      "title": "A miniature figure beneath a flower",
+      "post": ""
+    },
+    {
+      "id": "flower-80073",
+      "image": "/flower-80073.webp",
+      "title": "Two birds made of leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80078",
+      "image": "/flower-80078.webp",
+      "title": "A tiny floral arrangement on red",
+      "post": ""
+    },
+    {
+      "id": "flower-80079",
+      "image": "/flower-80079.webp",
+      "title": "A purple flower arrangement in a pot",
+      "post": ""
+    },
+    {
+      "id": "flower-80080",
+      "image": "/flower-80080.webp",
+      "title": "Deep red buds and leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80082",
+      "image": "/flower-80082.webp",
+      "title": "An arrangement of purple petals",
+      "post": ""
+    },
+    {
+      "id": "flower-80083",
+      "image": "/flower-80083.webp",
+      "title": "Orange petals in a patterned arrangement",
+      "post": ""
+    },
+    {
+      "id": "flower-80084",
+      "image": "/flower-80084.webp",
+      "title": "A collection of dark pressed petals",
+      "post": ""
+    },
+    {
+      "id": "flower-80086",
+      "image": "/flower-80086.webp",
+      "title": "Pink blooms and fine leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80087",
+      "image": "/flower-80087.webp",
+      "title": "Orange flowers on long green stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80088",
+      "image": "/flower-80088.webp",
+      "title": "A small spray of yellow flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80089",
+      "image": "/flower-80089.webp",
+      "title": "Framed yellow flowers on fine stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80091",
+      "image": "/flower-80091.webp",
+      "title": "A bouquet in a pink vase",
+      "post": ""
+    },
+    {
+      "id": "flower-80092",
+      "image": "/flower-80092.webp",
+      "title": "Blue pansies and green leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80093",
+      "image": "/flower-80093.webp",
+      "title": "Pale pansies on blue",
+      "post": ""
+    },
+    {
+      "id": "flower-80094",
+      "image": "/flower-80094.webp",
+      "title": "A swing beneath a flowering tree",
+      "post": ""
+    },
+    {
+      "id": "flower-80095",
+      "image": "/flower-80095.webp",
+      "title": "Blue and yellow flowers on slender stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80096",
+      "image": "/flower-80096.webp",
+      "title": "Yellow flowers in a brown vase",
+      "post": ""
+    },
+    {
+      "id": "flower-80097",
+      "image": "/flower-80097.webp",
+      "title": "Pink blossoms and rounded leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80098",
+      "image": "/flower-80098.webp",
+      "title": "Yellow sunburst flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80099",
+      "image": "/flower-80099.webp",
+      "title": "Blue flower spikes and leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80100",
+      "image": "/flower-80100.webp",
+      "title": "A tall arrangement of blue flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80101",
+      "image": "/flower-80101.webp",
+      "title": "Delicate striped petals",
+      "post": ""
+    },
+    {
+      "id": "flower-80103",
+      "image": "/flower-80103.webp",
+      "title": "A row of blue flowers behind a fence",
+      "post": ""
+    },
+    {
+      "id": "flower-80104",
+      "image": "/flower-80104.webp",
+      "title": "Blue flower spikes on slender grass",
+      "post": ""
+    },
+    {
+      "id": "flower-80105",
+      "image": "/flower-80105.webp",
+      "title": "A single yellow bloom",
+      "post": ""
+    },
+    {
+      "id": "flower-80106",
+      "image": "/flower-80106.webp",
+      "title": "Pink and purple blossoms in a tangle of stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80107",
+      "image": "/flower-80107.webp",
+      "title": "Botanical bookmarks on blue",
+      "post": ""
+    },
+    {
+      "id": "flower-80108",
+      "image": "/flower-80108.webp",
+      "title": "Golden flowers with delicate leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80109",
+      "image": "/flower-80109.webp",
+      "title": "Violet blossoms and branching leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80110",
+      "image": "/flower-80110.webp",
+      "title": "Warm-coloured foliage",
+      "post": ""
+    },
+    {
+      "id": "flower-80113",
+      "image": "/flower-80113.webp",
+      "title": "A bouquet on yellow paper",
+      "post": ""
+    },
+    {
+      "id": "flower-80116",
+      "image": "/flower-80116.webp",
+      "title": "Blue flowers on a candle",
+      "post": ""
+    },
+    {
+      "id": "flower-80117",
+      "image": "/flower-80117.webp",
+      "title": "Botanical artworks in a vertical frame",
+      "post": ""
+    },
+    {
+      "id": "flower-80119",
+      "image": "/flower-80119.webp",
+      "title": "A candle among pink petals",
+      "post": ""
+    },
+    {
+      "id": "flower-80121",
+      "image": "/flower-80121.webp",
+      "title": "A framed botanical composition",
+      "post": ""
+    },
+    {
+      "id": "flower-80122",
+      "image": "/flower-80122.webp",
+      "title": "Tiny golden flower clusters",
+      "post": ""
+    },
+    {
+      "id": "flower-80123",
+      "image": "/flower-80123.webp",
+      "title": "A basket of flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80125",
+      "image": "/flower-80125.webp",
+      "title": "A botanical composition in a deep frame",
+      "post": ""
+    },
+    {
+      "id": "flower-80126",
+      "image": "/flower-80126.webp",
+      "title": "Yellow and purple flowers on paper",
+      "post": ""
+    },
+    {
+      "id": "flower-80127",
+      "image": "/flower-80127.webp",
+      "title": "Blue butterflies and long stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80133",
+      "image": "/flower-80133.webp",
+      "title": "Orange blooms and pointed leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80134",
+      "image": "/flower-80134.webp",
+      "title": "Pink blossoms with dark leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80135",
+      "image": "/flower-80135.webp",
+      "title": "Orange flowers and fern-like foliage",
+      "post": ""
+    },
+    {
+      "id": "flower-80137",
+      "image": "/flower-80137.webp",
+      "title": "Yellow flowers with a blue border",
+      "post": ""
+    },
+    {
+      "id": "flower-80138",
+      "image": "/flower-80138.webp",
+      "title": "Star-shaped flowers and green leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80140",
+      "image": "/flower-80140.webp",
+      "title": "Blue blossoms and dark foliage",
+      "post": ""
+    },
+    {
+      "id": "flower-80141",
+      "image": "/flower-80141.webp",
+      "title": "Yellow blossoms and fern leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80142",
+      "image": "/flower-80142.webp",
+      "title": "A framed yellow-flower spray",
+      "post": ""
+    },
+    {
+      "id": "flower-80144",
+      "image": "/flower-80144.webp",
+      "title": "Orange blossoms and long green leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80149",
+      "image": "/flower-80149.webp",
+      "title": "Framed pale purple flowers",
+      "post": ""
+    },
+    {
+      "id": "flower-80151",
+      "image": "/flower-80151.webp",
+      "title": "Bright pink blossoms",
+      "post": ""
+    },
+    {
+      "id": "flower-80156",
+      "image": "/flower-80156.webp",
+      "title": "A single golden flower and leaves",
+      "post": ""
+    },
+    {
+      "id": "flower-80157",
+      "image": "/flower-80157.webp",
+      "title": "Orange buds and dark green stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80158",
+      "image": "/flower-80158.webp",
+      "title": "Yellow flower clusters on fine stems",
+      "post": ""
+    },
+    {
+      "id": "flower-80159",
+      "image": "/flower-80159.webp",
+      "title": "Purple blossoms and rounded leaves",
+      "post": ""
+    }
+  ]
+}
